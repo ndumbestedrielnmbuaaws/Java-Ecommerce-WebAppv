@@ -1,0 +1,14 @@
+<settings>
+  <servers>
+    <server>
+      <id>nexus-releases</id>
+      <username>Admin</username>
+      <password>Admin</password>
+    </server>
+    <server>
+      <id>nexus-snapshots</id>
+      <username>Admin</username>
+      <password>Admin</password>
+    </server>
+  </servers>
+</settings>
